@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zenihtha Clinic | Log in</title>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="frame">
+<header>
+  <a class="logo" href="#" data-page="home">ZENIHTHA<small>CLINIC</small></a>
+  <button class="burger btn" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#" class="active" data-page="home" data-t="home">Home</a>
+    <a href="#" data-page="about" data-t="about">About us</a>
+    <a href="#" data-page="doctors" data-t="doctors">Doctors &amp; Specialties</a>
+    <a href="#" data-page="contact" data-t="contact">Contact us</a>
+    <i class="line"></i>
+  </nav>
+  <div class="lang">
+    <button class="btn" id="langBtn" aria-expanded="false">🌐 <span>Eng</span> ▾</button>
+    <ul hidden><li><button data-lang="en">English</button></li><li><button data-lang="fr">Français</button></li><li><button data-lang="es">Español</button></li></ul>
+  </div>
+</header>
+<main>
+  <form class="card" novalidate>
+    <h1 data-t="title">Welcome</h1>
+    <p data-t="sub">Please enter your details</p>
+    <label class="field"><input id="email" type="email" placeholder="Email" aria-label="Email" autocomplete="email"><span>✉</span></label>
+    <small class="err" id="emailErr"></small>
+    <label class="field"><input id="pass" type="password" placeholder="Password" aria-label="Password" autocomplete="current-password">
+      <button type="button" id="eye" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 5C6 5 2 12 2 12s4 7 10 7 10-7 10-7-4-7-10-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm0-2a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></button></label>
+    <small class="err" id="passErr"></small>
+    <div class="row"><label><input type="checkbox" id="remember"> <span data-t="remember">Remember my email</span></label>
+      <button type="button" class="link muted" id="forgot" data-t="forgot">Forgot password?</button></div>
+    <button class="btn primary" id="submit"><span data-t="login">Log In</span></button>
+    <div class="or">OR</div>
+    <button type="button" class="btn google" id="google"><b>G</b> <span data-t="google">Continue with Google</span></button>
+    <p class="foot"><span data-t="noacc">Don’t have an account?</span> <button type="button" class="link" id="switch" data-t="signup">Sign up</button></p>
+  </form>
+</main>
+</div>
+<dialog><h2></h2><p></p><button class="btn primary">OK</button></dialog>
+<div class="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
